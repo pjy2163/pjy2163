@@ -19,8 +19,12 @@ Passionate about backend development, striving to grow every day.
 ### 💬 📚
 <a href="https://velog.io/@pjy2163"><img alt="Velog" src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=Velog&logoColor=white"></a>
 
-<br><br>
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pjy2163&layout=compact)
+<br>
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=pjy2163&show_icons=true&theme=tokyonight" width="400"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pjy2163&layout=compact&theme=tokyonight" width="300"/>
+</p>
+
 </div>
 <!--
 **pjy2163/pjy2163** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
