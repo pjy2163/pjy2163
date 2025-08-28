@@ -7,6 +7,16 @@
 
 Passionate about backend development, striving to grow every day.
 
+
+<a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=pjy2163&utm_content=line">
+  <img
+    src="https://render.gitanimals.org/lines/pjy2163?pet-id=748790932930016241"
+    width="800"
+    height="100"
+  />
+</a>
+  
+
 <br>
 
 ### 🛠️ Skills
