@@ -1,52 +1,91 @@
+# I'm Ji Young Park. 🌱
 
-<div align="center">
-  
-![header](https://capsule-render.vercel.app/api?type=blur&color=random&height=200&text=Hi%20Welcome!&fontColor=FFFFCC&animation=fadeIn&fontSize=30&fontAlignY=50)
+풀스택 개발 경험을 바탕으로 데이터 엔지니어링에 관심을 가지고 다양한 프로젝트를 진행하고 있습니다.
 
-## i'm JI YOUNG PARK 🌱 
+비즈니스 목표를 이해하고 데이터를 기반으로 문제를 해결하며, 더 나은 의사결정을 지원하는 시스템을 만드는 데 관심이 있습니다. 
+안정적인 데이터 파이프라인과 서비스를 구축하기 위해 꾸준히 배우고 기록하고 있습니다.
 
-Passionate about backend development, striving to grow every day.
-
-
-<a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=pjy2163&utm_content=line">
-  <img
-    src="https://render.gitanimals.org/lines/pjy2163?pet-id=748790932930016241"
-    width="800"
-    height="100"
-  />
-</a>
-  
 
 <br>
 
-### 🛠️ Skills
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=Java&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=black"/> <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=SpringBoot&logoColor=white"/> <br>
-<img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=MariaDB&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white"/> <br>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white"/> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=Kubernetes&logoColor=white"/>
-<br><br>
+## 🛠 Tech Stack
 
-### 💬 📚
-<a href="https://velog.io/@pjy2163"><img alt="Velog" src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=Velog&logoColor=white"></a>
+### Languages
 
-<br>
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=pjy2163&show_icons=true&theme=tokyonight" width="400"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pjy2163&layout=compact&theme=tokyonight" width="300"/>
+<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=OpenJDK&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 </p>
 
-</div>
-<!--
-**pjy2163/pjy2163** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Backend
 
-Here are some ideas to get you started:
+<p>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Data Engineering
+
+<p>
+<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
+<!-- Spark -->
+<!-- Airflow -->
+<!-- Tableau -->
+</p>
+
+### Database
+
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon_DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
+</p>
+
+### DevOps
+
+<p>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white"/>
+<img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white"/>
+</p>
+
+### Deployment
+
+<p>
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
+</p>
+
+### Monitoring
+
+<p>
+<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white"/>
+</p>
+
+### Collaboration
+
+<p>
+<img src="https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white"/>
+</p>
+
+
+
+## 📝 Blog
+
+<a href="https://velog.io/@pjy2163">
+  <img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white"/>
+</a>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pjy2163&show_icons=true&theme=tokyonight" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pjy2163&layout=compact&theme=tokyonight" height="170"/>
+</p>
