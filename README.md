@@ -75,7 +75,7 @@
 
 
 
-## 📝 Blog
+### 📝 Blog
 
 <a href="https://velog.io/@pjy2163">
   <img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white"/>
@@ -83,9 +83,7 @@
 
 ---
 
-## 📊 GitHub Stats
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=35&duration=3200&pause=4500&color=8F72DB&vCenter=true&multiline=true&repeat=true&random=false&width=1300&height=60&lines=📊+GitHub+Stats)](https://git.io/typing-svg)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pjy2163&show_icons=true&theme=tokyonight" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pjy2163&layout=compact&theme=tokyonight" height="170"/>
-</p>
+| ![Ji Young's GitHub Stats](https://github-readme-stats-bice-tau.vercel.app/api?username=pjy2163&theme=buefy&show_icons=true&hide_border=true) | ![Top Langs](https://github-readme-stats-bice-tau.vercel.app/api/top-langs/?username=pjy2163&langs_count=8&layout=compact&theme=buefy&hide_border=true) |
+| :-------------: | :-------------: |
