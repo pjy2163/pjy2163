@@ -43,7 +43,7 @@
   <img src="https://img.shields.io/badge/Optimization-8BBBA9?style=flat-square"/>
 </p>
 
-**서울시 공공데이터 기반 AI 주거 비교 분석 서비스**
+**서울시 공공데이터 기반 주거지 비교 분석 서비스**
 
 흩어진 공공데이터를 통합해 주거 후보지를 비교하고, 개인 리포트를 통해 의사결정을 지원하는 서비스입니다.
 
